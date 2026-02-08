@@ -6,37 +6,37 @@ Traffic Plus is an AI-powered real-time traffic monitoring and accident detectio
 The system uses computer vision models for vehicle detection and accident identification and integrates with Supabase for secure, scalable backend data management and real-time updates.
 
 # 🧠 Technologies Used
-# 🔹 Frontend
+🔹 Frontend
 React.js
 Vite
 Tailwind CSS (if used)
 Axios / Fetch API
 
-# 🔹 Backend
+🔹 Backend
 Supabase (PostgreSQL Database)
 Supabase Authentication
 Supabase Storage
 
-# 🔹 AI / Detection
+🔹 AI / Detection
 YOLO (You Only Look Once)
 OpenCV
 Python
 
-# 🔹 Version Control
+🔹 Version Control
 Git & GitHub
 
-# 🚗 Vehicle Detection
+🚗 Vehicle Detection
 
 Real-time vehicle identification
 Bounding box visualization
 Multi-class vehicle support
 
-# 🚨 Accident Detection
+🚨 Accident Detection
 Detection based on abnormal motion patterns
 Bounding box overlap analysis
 Confidence threshold filtering
 
-# 📡 Real-Time Data Logging
+📡 Real-Time Data Logging
 Stores:
 Timestamp
 Location
