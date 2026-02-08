@@ -1,70 +1,50 @@
-# Getting Started with Create React App
+# 🚦 Traffic Plus – Smart Traffic & Accident Detection System
+# 📌 Overview
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Traffic Plus is an AI-powered real-time traffic monitoring and accident detection system designed to improve urban road safety and traffic management efficiency.
 
-## Available Scripts
+The system uses computer vision models for vehicle detection and accident identification and integrates with Supabase for secure, scalable backend data management and real-time updates.
 
-In the project directory, you can run:
+# 🧠 Technologies Used
+# 🔹 Frontend
+React.js
+Vite
+Tailwind CSS (if used)
+Axios / Fetch API
 
-### `npm start`
+# 🔹 Backend
+Supabase (PostgreSQL Database)
+Supabase Authentication
+Supabase Storage
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+# 🔹 AI / Detection
+YOLO (You Only Look Once)
+OpenCV
+Python
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# 🔹 Version Control
+Git & GitHub
 
-### `npm test`
+# 🚗 Vehicle Detection
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Real-time vehicle identification
+Bounding box visualization
+Multi-class vehicle support
 
-### `npm run build`
+# 🚨 Accident Detection
+Detection based on abnormal motion patterns
+Bounding box overlap analysis
+Confidence threshold filtering
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# 📡 Real-Time Data Logging
+Stores:
+Timestamp
+Location
+Vehicle count
+Accident status
+Data synced to Supabase PostgreSQL
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# 📈 Dashboard
+View traffic density
+Accident logs
+Historical data monitoring
